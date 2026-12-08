@@ -4,8 +4,13 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Portfólio - Nathalya Santos Cidreira</title>
-        <!-- Vincula o arquivo de estilos CSS -->
+        <meta name="description"
+            content="Portfólio de Nathalya Santos Cidreira — Desenvolvedora Full Stack Pleno com mais de 3 anos de experiência em Angular, TypeScript, Node.js, NestJS e MongoDB.">
+        <meta property="og:title" content="Nathalya Santos Cidreira | Desenvolvedora Full Stack">
+        <meta property="og:description"
+            content="Projetos em produção, experiência Full Stack (Angular, NestJS, Node.js, MongoDB/Mongoose) e contato profissional.">
+        <meta property="og:type" content="website">
+        <title>Nathalya Santos Cidreira | Desenvolvedora Full Stack</title>
         <link rel="stylesheet" href="style.css">
     </head>
 
@@ -13,16 +18,18 @@
         <!-- Cabeçalho contendo a barra de navegação e o botão de tema -->
         <header class="navbar">
             <div class="container nav-container">
-                <h1 class="logo">Nathy Cidreira</h1>
-                <nav>
+                <a href="#sobre" class="logo">Nathy Cidreira</a>
+                <nav aria-label="Navegação principal">
                     <ul class="nav-links">
                         <li><a href="#sobre">Sobre mim</a></li>
+                        <li><a href="#experiencia">Experiência</a></li>
                         <li><a href="#formacao">Formação</a></li>
-                        <li><a href="#portfolio">Portfólio</a></li>
+                        <li><a href="#portfolio">Projetos</a></li>
                         <li><a href="#contato">Contato</a></li>
                     </ul>
                 </nav>
-                <button id="theme-toggle" class="btn-theme" title="Alternar Tema Escuro/Claro">🌓 Tema</button>
+                <button id="theme-toggle" class="btn-theme" type="button" aria-label="Alternar tema claro e escuro"
+                    title="Alternar Tema Escuro/Claro">🌓 Tema</button>
             </div>
         </header>
 
@@ -31,38 +38,51 @@
             <!-- Seção: Sobre mim -->
             <section id="sobre" class="section">
                 <div class="container">
+                    <span class="hero-badge">Desenvolvedora Full Stack Pleno • +3 anos de experiência</span>
                     <h2>Sobre mim</h2>
                     <div class="about-wrapper">
                         <div class="about-img">
-                            <img src="assets/img/profile.jpg" alt="Foto de Nathy Cidreira">
+                            <img src="assets/img/profile.jpg" alt="Foto de Nathalya Santos Cidreira">
                         </div>
                         <div class="about-content">
                             <p>
-                                Olá! Meu nome é Nathalya Santos Cidreira (nickname romanoff nos games), sou natural de
-                                Salvador/BA, mas resido em Caldas Novas/GO.
-
-                                Sou Desenvolvedora Pleno com foco em construir aplicações escaláveis e eficientes. Meu
-                                dia a
-                                dia é imerso no ecossistema JavaScript, onde domino tecnologias como Node.js,
-                                TypeScript,
-                                NestJS e Angular. Sou uma entusiasta ferrenha do Linux Mint, que é meu sistema principal
-                                e
-                                garante o ambiente robusto que exijo para codar com alta produtividade.
-
-                                Atualmente, sigo aprimorando minha base teórica cursando ADS na UNINTER, unindo a
-                                prática do mercado à formação acadêmica.
+                                Olá! Sou a <strong>Nathalya Santos Cidreira</strong> (conhecida como
+                                <strong>romanoff</strong> na comunidade tech), natural de Salvador/BA e residente em
+                                Caldas Novas/GO.
+                            </p>
+                            <p>
+                                Atuo como <strong>Desenvolvedora Full Stack Pleno</strong> desde junho de 2023,
+                                construindo aplicações web escaláveis, seguras e de alta disponibilidade. No meu dia a
+                                dia trabalho intensamente com o ecossistema JavaScript/TypeScript — especialmente
+                                <strong>Angular, Node.js, NestJS e MongoDB (Mongoose)</strong> — rodando em ambiente
+                                Linux Mint para máxima produtividade.
+                            </p>
+                            <p>
+                                Paralelamente à prática de mercado, curso o final do 3º semestre de
+                                <strong>Análise e Desenvolvimento de Sistemas (ADS)</strong> na UNINTER, consolidando
+                                fundamentos de engenharia de software e arquitetura.
                             </p>
 
+                            <div class="hero-actions">
+                                <a href="#portfolio" class="btn">Ver Projetos</a>
+                                <a href="https://www.linkedin.com/in/nathalya-cidreira/" target="_blank"
+                                    rel="noopener noreferrer" class="btn btn-outline">LinkedIn</a>
+                                <a href="https://github.com/ROMANOFF-97" target="_blank" rel="noopener noreferrer"
+                                    class="btn btn-outline">GitHub</a>
+                                <a href="https://romanoff-97.github.io/carta-de-apresentacao/" target="_blank"
+                                    rel="noopener noreferrer" class="btn btn-outline">Carta de Apresentação</a>
+                            </div>
+
                             <div class="hobbies">
-                                <h3>Além do Código / Hobbies</h3>
+                                <h3>Além do Código</h3>
                                 <ul>
-                                    <li>🎮 <strong>Gamer:</strong> Jogar videogame nos tempos livres</li>
-                                    <li>🐕 <strong>Dog Person:</strong> Aproveitando o tempo livre com minha companheira
-                                        de quatro patas.</li>
-                                    <li>🐧 <strong>Linux Enthusiast:</strong> Customizando e explorando as
-                                        possibilidades do ecossistema Linux Mint.</li>
-                                    <li>☕ <strong>Coffee & Logic:</strong> Aquela pausa estratégica para café enquanto
-                                        refatoro alguma lógica complexa.</li>
+                                    <li>🎮 <strong>Gamer:</strong> Jogos nos momentos livres</li>
+                                    <li>🐕 <strong>Dog Person:</strong> Tempo livre com minha companheira de quatro
+                                        patas</li>
+                                    <li>🐧 <strong>Linux Enthusiast:</strong> Customização e produtividade no Linux Mint
+                                    </li>
+                                    <li>☕ <strong>Coffee &amp; Logic:</strong> Café estratégico durante boas refatorações
+                                    </li>
                                 </ul>
                             </div>
                         </div>
@@ -70,23 +90,59 @@
                 </div>
             </section>
 
+            <!-- Seção: Experiência Profissional -->
+            <section id="experiencia" class="section bg-alt">
+                <div class="container">
+                    <h2>Experiência Profissional</h2>
+
+                    <div class="experience-card">
+                        <div class="experience-header">
+                            <div>
+                                <h3>Desenvolvedora Full Stack Pleno</h3>
+                                <p class="experience-subtitle">Projetos em Produção, Parcerias Corporativas &amp; Produto Próprio</p>
+                            </div>
+                            <span class="experience-period">Jun/2023 — Atual (3 anos e 6 meses)</span>
+                        </div>
+
+                        <ul class="experience-list">
+                            <li>
+                                Arquitetura, desenvolvimento e manutenção contínua de plataformas web críticas com
+                                <strong>Angular, TypeScript, Node.js, NestJS e MongoDB (Mongoose)</strong>.
+                            </li>
+                            <li>
+                                Aplicação prática de <strong>Clean Architecture</strong>, princípios <strong>SOLID</strong>,
+                                boas práticas de segurança (OWASP/LGPD) e modelagem orientada a performance.
+                            </li>
+                            <li>
+                                Atuação no ecossistema <strong>Turihub</strong>, com motor de reservas e painel gerencial
+                                já em produção e utilização pelo grupo <strong>Hotel CTC / Adtur</strong>.
+                            </li>
+                            <li>
+                                Responsabilidade integral pelo <strong>ExtratoOFX</strong>, conduzindo desde a
+                                implementação dos conversores e interface até o suporte direto aos usuários finais.
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
             <!-- Seção: Formação -->
-            <section id="formacao" class="section bg-alt">
+            <section id="formacao" class="section">
                 <div class="container">
                     <h2>Formação e Conhecimentos</h2>
 
                     <div class="education-card">
                         <h3>Análise e Desenvolvimento de Sistemas (ADS)</h3>
                         <p><strong>Instituição:</strong> Centro Universitário Internacional (UNINTER)</p>
-                        <p><strong>Status:</strong> Graduação em andamento (Consolidando base acadêmica).</p>
+                        <p><strong>Status:</strong> Em andamento — final do 3º semestre.</p>
                     </div>
 
                     <div class="skills">
-                        <h3>Stack Tecnológica & Expertises</h3>
+                        <h3>Stack Tecnológica &amp; Expertises</h3>
                         <ul class="skills-list">
-                            <li><strong>Backend:</strong> Node.js, TypeScript, NestJS e MongoDB</li>
-                            <li><strong>Frontend:</strong> Angular, HTML5 semântico e CSS3 avançado (Flexbox/Grid)</li>
-                            <li><strong>Ambiente & DevTools:</strong> Linux Mint (OS Principal), Git, Docker e Bash</li>
+                            <li><strong>Backend:</strong> Node.js, TypeScript, NestJS, MongoDB e Mongoose</li>
+                            <li><strong>Frontend:</strong> Angular, TypeScript, HTML5 semântico e CSS3/SCSS</li>
+                            <li><strong>Ambiente &amp; DevTools:</strong> Linux Mint (OS Principal), Git, Docker e Bash</li>
                             <li><strong>Arquitetura:</strong> APIs RESTful, Clean Architecture e Princípios SOLID</li>
                             <li><strong>Idiomas:</strong> Inglês Técnico para Documentação e Desenvolvimento</li>
                         </ul>
@@ -95,67 +151,125 @@
             </section>
 
             <!-- Seção: Portfólio -->
-            <section id="portfolio" class="section">
+            <section id="portfolio" class="section bg-alt">
                 <div class="container">
-                    <h2>Experiência & Projetos em Produção</h2>
-                    <p style="text-align: center; margin-bottom: 2rem;">
-                        <em>Foco em soluções escaláveis, arquitetura de sistemas e manutenção de plataformas
-                            críticas.</em>
-                        <br><em>Nota: Grande parte dos meus projetos atuais reside em repositórios privados devido a
-                            parcerias corporativas e NDAs. Abaixo, descrevo a stack e o escopo técnico.</em>
+                    <h2>Projetos em Produção</h2>
+                    <p class="section-intro">
+                        Soluções reais em operação, unindo arquitetura escalável, estabilidade e foco no usuário final.
+                        <em>Parte dos repositórios corporativos é privada por força de NDA, com escopo técnico detalhado abaixo.</em>
                     </p>
 
                     <div class="projects-grid">
-                        <div class="project-card">
-                            <h3>Conversor de Extratos Bancários</h3>
-                            <p>Aplicação funcional e em produção para conversão e tratamento de dados financeiros.
-                                Desenvolvida com foco em precisão algorítmica e facilidade de uso para o usuário final.
+                        <article class="project-card">
+                            <div class="project-header">
+                                <h3>Vitrine Caldas Novas</h3>
+                                <span class="project-badge">Em Produção</span>
+                            </div>
+                            <p>
+                                Plataforma web publicada para vitrine digital e conexão com o público local em Caldas
+                                Novas/GO, construída com foco em desempenho, responsividade e experiência de navegação.
                             </p>
                             <div class="tech-tags">
-                                <span class="tag">TypeScript</span> <span class="tag">Node.js</span> <span
-                                    class="tag">Processamento de Dados</span>
+                                <span class="tag">Angular</span>
+                                <span class="tag">TypeScript</span>
+                                <span class="tag">Full Stack</span>
                             </div>
-                            <br>
+                            <a href="https://vitrinecn.pedehub.com.br" target="_blank" rel="noopener noreferrer"
+                                class="btn">Acessar Aplicação</a>
+                        </article>
+
+                        <article class="project-card">
+                            <div class="project-header">
+                                <h3>ExtratoOFX</h3>
+                                <span class="project-badge">Ponta a Ponta</span>
+                            </div>
+                            <p>
+                                Aplicação em produção para conversão e tratamento de extratos bancários. Sou
+                                integralmente responsável pelo produto — da implementação de novos layouts e regras de
+                                negócio até o suporte aos usuários.
+                            </p>
+                            <div class="tech-tags">
+                                <span class="tag">TypeScript</span>
+                                <span class="tag">Node.js</span>
+                                <span class="tag">NestJS</span>
+                                <span class="tag">Processamento de Dados</span>
+                            </div>
                             <a href="https://extratoofx.com" target="_blank" rel="noopener noreferrer"
                                 class="btn">Acessar Aplicação</a>
-                        </div>
+                        </article>
 
-                        <div class="project-card">
-                            <h3>Motor de Reservas & Painel Gerencial</h3>
-                            <p>Responsável técnica pela manutenção e implementação de novas funcionalidades no motor de
-                                reservas dos grupos Hotel CTC e Adtur. Gestão completa do painel gerencial
-                                administrativo.</p>
-                            <div class="tech-tags">
-                                <span class="tag">Angular</span> <span class="tag">NestJS</span> <span
-                                    class="tag">Manutenção Crítica</span>
+                        <article class="project-card">
+                            <div class="project-header">
+                                <h3>Turihub — Reservas &amp; Painel</h3>
+                                <span class="project-badge">Hotel CTC</span>
                             </div>
-                            <br>
-                            <a href="https://github.com/Romanoff-97" target="_blank" rel="noopener noreferrer"
+                            <p>
+                                Ecossistema em construção para o setor hoteleiro, com motor de reservas e painel
+                                gerencial administrativo já em produção e utilização contínua pelo grupo Hotel CTC e
+                                Adtur.
+                            </p>
+                            <div class="tech-tags">
+                                <span class="tag">Angular</span>
+                                <span class="tag">NestJS</span>
+                                <span class="tag">MongoDB</span>
+                                <span class="tag">Mongoose</span>
+                            </div>
+                            <a href="https://github.com/ROMANOFF-97" target="_blank" rel="noopener noreferrer"
                                 class="btn">Perfil GitHub</a>
-                        </div>
+                        </article>
 
-                        <div class="project-card">
-                            <h3>APIs e Microserviços Escaláveis</h3>
-                            <p>Desenvolvimento de APIs utilizando NestJS e MongoDB, aplicando Clean Architecture e
-                                SOLID. Automação de ambientes em Linux Mint para garantir deploys seguros e alta
-                                disponibilidade.</p>
-                            <div class="tech-tags">
-                                <span class="tag">NestJS</span> <span class="tag">MongoDB</span> <span
-                                    class="tag">Docker</span>
+                        <article class="project-card">
+                            <div class="project-header">
+                                <h3>APIs &amp; Microsserviços Escaláveis</h3>
+                                <span class="project-badge">Arquitetura</span>
                             </div>
-                            <br>
-                            <a href="https://github.com/Romanoff-97" target="_blank" rel="noopener noreferrer"
+                            <p>
+                                Desenvolvimento de APIs RESTful com NestJS e MongoDB/Mongoose aplicando Clean
+                                Architecture, princípios SOLID, auditoria e automação em ambiente Linux para deploys
+                                seguros.
+                            </p>
+                            <div class="tech-tags">
+                                <span class="tag">NestJS</span>
+                                <span class="tag">Mongoose</span>
+                                <span class="tag">Docker</span>
+                                <span class="tag">SOLID</span>
+                            </div>
+                            <a href="https://github.com/ROMANOFF-97" target="_blank" rel="noopener noreferrer"
                                 class="btn">Perfil GitHub</a>
-                        </div>
+                        </article>
                     </div>
                 </div>
             </section>
 
             <!-- Seção: Contato -->
-            <section id="contato" class="section bg-alt">
+            <section id="contato" class="section">
                 <div class="container">
                     <h2>Contato</h2>
-                    <p>Tem interesse no meu perfil? Envie uma mensagem preenchendo o formulário abaixo.</p>
+                    <p class="section-intro-left">
+                        Tem interesse no meu perfil ou quer conversar sobre um projeto? Escolha um canal direto ou
+                        envie uma mensagem pelo formulário abaixo.
+                    </p>
+
+                    <div class="contact-channels">
+                        <div class="channel-card">
+                            <span class="channel-label">E-mail direto</span>
+                            <a href="mailto:nscidreira@hotmail.com" class="channel-value">nscidreira@hotmail.com</a>
+                            <button type="button" id="copy-email-btn" class="btn-copy"
+                                data-email="nscidreira@hotmail.com">Copiar e-mail</button>
+                        </div>
+
+                        <div class="channel-card">
+                            <span class="channel-label">LinkedIn</span>
+                            <a href="https://www.linkedin.com/in/nathalya-cidreira/" target="_blank"
+                                rel="noopener noreferrer" class="channel-value">/in/nathalya-cidreira</a>
+                        </div>
+
+                        <div class="channel-card">
+                            <span class="channel-label">GitHub</span>
+                            <a href="https://github.com/ROMANOFF-97" target="_blank" rel="noopener noreferrer"
+                                class="channel-value">@ROMANOFF-97</a>
+                        </div>
+                    </div>
 
                     <!-- Formulário de Contato -->
                     <form id="contact-form" class="contact-form" novalidate>
@@ -178,30 +292,30 @@
                             <span class="error-msg" id="error-mensagem">A mensagem não pode estar vazia.</span>
                         </div>
 
-                        <button type="submit" class="btn">Enviar Mensagem</button>
+                        <button type="submit" class="btn">Enviar via E-mail</button>
                     </form>
                 </div>
             </section>
         </main>
 
-        <!-- Modal Customizado (Sucesso de Envio) -->
-        <div id="success-modal" class="modal">
+        <!-- Modal Customizado (Confirmação de Envio) -->
+        <div id="success-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
             <div class="modal-content">
-                <h3>Mensagem Enviada!</h3>
-                <p>Sua mensagem foi recebida com sucesso. Retornarei o contato em breve.</p>
-                <button id="close-modal" class="btn">Fechar</button>
+                <h3 id="modal-title">Redirecionando para o E-mail</h3>
+                <p>Seu aplicativo de e-mail foi aberto com a mensagem preenchida para
+                    <strong>nscidreira@hotmail.com</strong>. Caso prefira, você também pode copiar o endereço na seção
+                    de contato.</p>
+                <button id="close-modal" type="button" class="btn">Fechar</button>
             </div>
         </div>
 
         <!-- Rodapé -->
         <footer>
             <div class="container">
-                <p>&copy; <span id="current-year"></span> Nathalya Santos Cidreira - Estudante de ADS na UNINTER.
-                </p>
+                <p>&copy; <span id="current-year"></span> Nathalya Santos Cidreira • Desenvolvedora Full Stack.</p>
             </div>
         </footer>
 
-        <!-- Vincula o arquivo de script JavaScript -->
         <script src="script.js"></script>
     </body>
 
